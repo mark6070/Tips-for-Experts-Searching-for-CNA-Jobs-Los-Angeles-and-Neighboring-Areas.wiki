@@ -1,6 +1,6 @@
 ## Introduction
 
-Many professionals are working in the caregiver industry in Los Angeles and surrounding areas. These professionals have undergone training and have the needed experience to take any task that come their way in the caregiver industry. All the experts are patients, compassionate and passionate when doing their jobs. On top of that many of them are dependable and trustworthy hence employers don't need to have worries when they leave the CNAs with their relatives in their homes. Below is a brief discussion of tips for experts searching for CNA Jobs Los Angeles.
+Many professionals are working in the caregiver industry in Los Angeles and surrounding areas. These professionals have undergone training and have the needed experience to take any task that come their way in the caregiver industry. All the experts are patients, compassionate and passionate when doing their jobs. On top of that many of them are dependable and trustworthy hence employers don't need to have worries when they leave the CNAs with their relatives in their homes. Below is a brief discussion of tips for experts searching for [CNA Jobs Los Angeles](https://caregiverjobs.us/).
 
 ## Roles for you
 
